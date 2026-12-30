@@ -1,7 +1,7 @@
 url: https://monitor.czechnomad.cz
-status: up
-code: 200
-responseTime: 500
-lastUpdated: 2026-12-29T23:04:16.555Z
+status: down
+code: 502
+responseTime: 198
+lastUpdated: 2026-12-30T11:20:03.486Z
 startTime: 2026-10-07T13:54:13.656Z
 generator: Upptime <https://github.com/upptime/upptime>
